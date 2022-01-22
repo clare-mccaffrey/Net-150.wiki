@@ -6,9 +6,11 @@ Any problems you ran into during the lab, and what troubleshooting steps you too
 Individual labs will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document.)*
 
 **Summary**
+
 I put in many commands in the command prompt that showed me different information about servers/ip addresses.
 
 **Commands**
+
 ipconfig - shows Connection-specific DNS suffix, ipv4 address, subnet mask, and default gateway
 
 ipconfig /all - shows windows ip configuration, internet adapter, and  Ethernet0
@@ -23,6 +25,7 @@ nslookup - shows the domain name and ip address(es) of a website. Once you write
 I ran into no issues when carrying out this lab 
 
 **Questions**
+
 Record the following for the ipconfig, ping, tracert, and nslookup commands:
 What information does each command provide?
 How do you use each one?
