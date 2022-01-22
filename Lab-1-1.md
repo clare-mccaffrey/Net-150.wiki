@@ -22,6 +22,7 @@ tracert - shows each router encountered between my device and google. You write 
 nslookup - shows the domain name and ip address(es) of a website. Once you write nslookup it will give you a > and you write the server.
 
 **Issues**
+
 I ran into no issues when carrying out this lab 
 
 **Questions**
