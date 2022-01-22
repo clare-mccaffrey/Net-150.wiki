@@ -1,4 +1,4 @@
-#Lab 1-1 Tech Jounral
+# Lab 1-1 Tech Jounral
 
 *A brief (one sentence) summary describing what you did in the lab.
 Any commands or instructions that you found useful and will need to use again in the future.
