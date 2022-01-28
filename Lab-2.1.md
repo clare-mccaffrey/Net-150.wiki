@@ -13,6 +13,8 @@ In this lab we used the application packet tracer to visualize how packets trave
 
 I had no issues when carrying out this lab. Though I wasn't a huge fan of the interface 
 
+**Questions**
+
 How do you deploy workstations and switches in Packet Tracer?
 
 In the bottom left of the page there is a menu to select what type of device you want to select. Click on the one you need and then click and drag into the space. 
