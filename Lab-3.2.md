@@ -19,14 +19,6 @@ I had no issues with Wireshark while carrying out the lab, the interface just to
 
 **Questions**
 
-How did you find the Ethernet interface to use for Wireshark?
-
-With ipconfig /all in the command prompt
-
-Did you use any filters to find your ping packets?
-
-Yes, I filtered by icmp in order to only see the ping requests and replies.
-
-Where did you find the MAC addresses within the network packets?
-
-In the second layer of information, Ethernet II. It listed the destination MAC address and the source MAC address
+How do you assign IP addresses and subnet masks to PCs in Packet Tracer?
+How do you enter admin mode on the CLI in Packet Tracer?
+How can you view the MAC address table from the CLI in Packet Tracer?
