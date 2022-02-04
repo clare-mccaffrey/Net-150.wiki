@@ -15,10 +15,18 @@ arp  –a - shows the arp table to see if there are any entries
 
 **Issues**
 
-I had no issues with Wireshark while carrying out the lab, the interface just took some time to get used to
+I had no issues with Wireshark while carrying out the lab.
 
 **Questions**
 
 How do you assign IP addresses and subnet masks to PCs in Packet Tracer?
+
+You double click on the PC and go to the config tab and then click FastEthernet0 and there is a section where you can assign an IP and a subnet mask.
+
 How do you enter admin mode on the CLI in Packet Tracer?
+
+You type enable.
+
 How can you view the MAC address table from the CLI in Packet Tracer?
+
+Click the switch and click CLI for the command line interface. Type show mac-address-table and it will show the table. 
